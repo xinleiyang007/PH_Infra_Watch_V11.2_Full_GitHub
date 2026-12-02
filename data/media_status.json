@@ -1,5 +1,207 @@
 {
+  "generated_at": "2026-12-02T05:40:52.023408+00:00",
   "configured_sources": 25,
-  "successful_sources": 0,
-  "sources": []
+  "successful_sources": 23,
+  "sources": [
+    {
+      "id": "philstar_business",
+      "label": "Philstar · Business",
+      "state": "ok",
+      "fetched": 20,
+      "relevant": 1,
+      "latest_article_published_at": "2026-11-30T16:00:00+00:00"
+    },
+    {
+      "id": "businessworld",
+      "label": "BusinessWorld",
+      "state": "ok",
+      "fetched": 30,
+      "relevant": 0,
+      "latest_article_published_at": null
+    },
+    {
+      "id": "inquirer_business",
+      "label": "Inquirer · Business",
+      "state": "ok",
+      "fetched": 40,
+      "relevant": 1,
+      "latest_article_published_at": "2026-12-01T12:19:23+00:00"
+    },
+    {
+      "id": "gma_news",
+      "label": "GMA News",
+      "state": "ok",
+      "fetched": 15,
+      "relevant": 1,
+      "latest_article_published_at": "2026-12-02T01:14:53+00:00"
+    },
+    {
+      "id": "rappler_business",
+      "label": "Rappler · Business",
+      "state": "ok",
+      "fetched": 10,
+      "relevant": 0,
+      "latest_article_published_at": null
+    },
+    {
+      "id": "rappler_ph",
+      "label": "Rappler · Philippines",
+      "state": "ok",
+      "fetched": 10,
+      "relevant": 0,
+      "latest_article_published_at": null
+    },
+    {
+      "id": "inquirer_national",
+      "label": "Inquirer · Newsinfo",
+      "state": "ok",
+      "fetched": 40,
+      "relevant": 1,
+      "latest_article_published_at": "2026-12-01T21:30:42+00:00"
+    },
+    {
+      "id": "manilatimes_business",
+      "label": "The Manila Times · Business",
+      "state": "error",
+      "fetched": 0,
+      "relevant": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "manilabulletin_index",
+      "label": "Manila Bulletin · 索引",
+      "state": "ok",
+      "fetched": 23,
+      "relevant": 4,
+      "latest_article_published_at": "2026-11-21T01:51:54+00:00"
+    },
+    {
+      "id": "businessmirror_index",
+      "label": "BusinessMirror · 索引",
+      "state": "ok",
+      "fetched": 100,
+      "relevant": 0,
+      "latest_article_published_at": null
+    },
+    {
+      "id": "abs_cbn_index",
+      "label": "ABS-CBN News · 索引",
+      "state": "ok",
+      "fetched": 0,
+      "relevant": 0,
+      "latest_article_published_at": null
+    },
+    {
+      "id": "sunstar_index",
+      "label": "SunStar · 索引",
+      "state": "ok",
+      "fetched": 59,
+      "relevant": 1,
+      "latest_article_published_at": "2026-11-15T08:00:00+00:00"
+    },
+    {
+      "id": "manilastandard_index",
+      "label": "Manila Standard · 索引",
+      "state": "ok",
+      "fetched": 9,
+      "relevant": 3,
+      "latest_article_published_at": "2026-12-02T03:17:42+00:00"
+    },
+    {
+      "id": "dailytribune_index",
+      "label": "Daily Tribune · 索引",
+      "state": "ok",
+      "fetched": 100,
+      "relevant": 4,
+      "latest_article_published_at": "2026-11-27T14:26:43+00:00"
+    },
+    {
+      "id": "pna_index",
+      "label": "Philippine News Agency · 索引",
+      "state": "ok",
+      "fetched": 0,
+      "relevant": 0,
+      "latest_article_published_at": null
+    },
+    {
+      "id": "doe_index",
+      "label": "DOE · 项目公告索引",
+      "state": "ok",
+      "fetched": 37,
+      "relevant": 3,
+      "latest_article_published_at": "2026-12-01T08:44:58+00:00"
+    },
+    {
+      "id": "ppp_index",
+      "label": "PPP Center · 项目索引",
+      "state": "ok",
+      "fetched": 13,
+      "relevant": 1,
+      "latest_article_published_at": "2026-11-03T08:00:00+00:00"
+    },
+    {
+      "id": "dict_index",
+      "label": "DICT · 数字基础设施索引",
+      "state": "ok",
+      "fetched": 4,
+      "relevant": 0,
+      "latest_article_published_at": null
+    },
+    {
+      "id": "bcda_index",
+      "label": "BCDA · Clark 项目索引",
+      "state": "ok",
+      "fetched": 2,
+      "relevant": 0,
+      "latest_article_published_at": null
+    },
+    {
+      "id": "topics_storage",
+      "label": "跨媒体 · 储能与充电",
+      "state": "ok",
+      "fetched": 26,
+      "relevant": 3,
+      "latest_article_published_at": "2026-12-01T08:08:24+00:00"
+    },
+    {
+      "id": "topics_ict",
+      "label": "跨媒体 · ICT 工程",
+      "state": "ok",
+      "fetched": 8,
+      "relevant": 4,
+      "latest_article_published_at": "2026-11-27T13:18:46+00:00"
+    },
+    {
+      "id": "philstar_headlines",
+      "label": "Philstar · Headlines",
+      "state": "ok",
+      "fetched": 10,
+      "relevant": 0,
+      "latest_article_published_at": null
+    },
+    {
+      "id": "manilatimes_green",
+      "label": "The Manila Times · Green Industries",
+      "state": "error",
+      "fetched": 0,
+      "relevant": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "powerphilippines_index",
+      "label": "Power Philippines · 能源行业索引",
+      "state": "ok",
+      "fetched": 42,
+      "relevant": 9,
+      "latest_article_published_at": "2026-12-01T09:17:04+00:00"
+    },
+    {
+      "id": "dcd_ph_index",
+      "label": "Data Center Dynamics · 菲律宾数据中心索引",
+      "state": "ok",
+      "fetched": 7,
+      "relevant": 1,
+      "latest_article_published_at": "2026-11-20T08:00:00+00:00"
+    }
+  ]
 }

@@ -1,4 +1,756 @@
 {
   "schema_version": "11.2",
-  "leads": []
+  "leads": [
+    {
+      "id": "386ffd55f70ad0593c19e6c3",
+      "title": "Okada Foundation donates PHP 10 million to bring solar power to remote schools at the Star Magical Christmas 2026",
+      "summary_excerpt": "Okada Foundation donates PHP 10 million to bring solar power to remote schools at the Star Magical Christmas 2026 Manila Standard",
+      "publisher": "Manila Standard",
+      "source_label": "Manila Standard · 索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-02T03:17:42+00:00",
+      "first_seen_at": "2026-12-02T05:40:59.244388+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQnQtNGRMYWczM3ZmQkhkbWtCRmtnSjU3OXVVb2tzQ3ZSU3dILWpBX1kzR2tFTHVxMjJRaThOb1oxZkljRVlLR3lsc19nejhCdGdjeHR4YUpzc2ZqOUpjbEIxd05Oc0d6S0MtTVMxZ1U3NkdWVmFPTERrUkYzdXFkVWh6cHY0Z0NPc2NmM2l5TUNNUGhHNjVTb2ViTFkyejJxYnFxUHR5Tlo5NDNQMzRNcHRFeF9Scnd0RllLLURTaG9wdFZNeFpONFdZU3JzbVlnVVJMa2hFVnpwWFo4dzJDbFRlb2xjRzJiMVVQUFU5V0FHbUtuZTRZTg?oc=5",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "4c7f04d3f0740ea70910adbb",
+      "title": "NGCP: Visayas grid under yellow alert on Wednesday, Dec. 2, 2026",
+      "summary_excerpt": "The Visayas power grid will be placed under yellow alert on Wednesday due to thin reserves resulting from the unavailability of several power plants, the National Grid Corporation of the Philippines said.",
+      "publisher": "GMA News",
+      "source_label": "GMA News",
+      "source_method": "rss",
+      "published_at": "2026-12-02T01:14:53+00:00",
+      "first_seen_at": "2026-12-02T05:40:53.896240+00:00",
+      "url": "https://www.gmanetwork.com/news/topstories/regions/1011393/ngcp-visayas-grid-under-yellow-alert-on-wednesday-dec-2-2026/story/",
+      "categories": [
+        "power_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "ef8c23ddbb7bde4e79cfd9f3",
+      "title": "House bill easing rules for household RE systems OK’d on 2nd reading",
+      "summary_excerpt": "MANILA, Philippines — The House on Tuesday passed, on second reading, a bill that would ease regulatory hurdles for renewable energy (RE) systems and make it simpler for households to install them. Lawmakers approved by voice vote House Bill 12084, which aims to cut red tape for small RE systems meant for personal use that",
+      "publisher": "Inquirer",
+      "source_label": "Inquirer · Newsinfo",
+      "source_method": "rss",
+      "published_at": "2026-12-01T21:30:42+00:00",
+      "first_seen_at": "2026-12-02T05:40:56.218052+00:00",
+      "url": "https://newsinfo.inquirer.net/2350407/house-bill-easing-rules-for-household-re-systems-okd-on-2nd-reading",
+      "categories": [
+        "power_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "2bad1a2582fefe864a004894",
+      "title": "MGEN invests P90M in MTerra solar host communities",
+      "summary_excerpt": "MANILA, Philippines — Meralco PowerGen Corp. (MGEN) is expanding the impact of its mammoth Luzon solar facility beyond electricity generation, having invested more than P90 million in its host communities so far. The community development initiatives, focused on education, livelihood, health, and infrastructure, benefit more than one million individuals across Bulacan and Nueva Ecija, the firm",
+      "publisher": "Inquirer",
+      "source_label": "Inquirer · Business",
+      "source_method": "rss",
+      "published_at": "2026-12-01T12:19:23+00:00",
+      "first_seen_at": "2026-12-02T05:40:53.461120+00:00",
+      "url": "https://business.inquirer.net/623582/mgen-invests-p90m-in-mterra-solar-host-communities",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "34a8d2df7054e18ae117a027",
+      "title": "Marcos orders expansion of affordable rooftop solar financing for households",
+      "summary_excerpt": "Marcos orders expansion of affordable rooftop solar financing for households Power Philippines",
+      "publisher": "Power Philippines",
+      "source_label": "Power Philippines · 能源行业索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-01T09:17:04+00:00",
+      "first_seen_at": "2026-12-02T05:41:03.706633+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRnZTWkVKOTN3U1M1bU9DZ3pZUkVOOFJnU3U1UFpxYTd4c1Z1ekhNZGpya1F6c2VOeG9NaEtiblI1djV5cmRyejRJWUVMV0JTRjloRlhpUVdCRVJQOElycDMxTXRYZ0QtaHRjTU0zeWVjenBuT3JEWEFFa1hSTkY3SnhOdFZqVnhibnRJS2NtVmMtT2VROW5zQWxZd29QVEJRdTRhc3R5ZmpJZw?oc=5",
+      "categories": [
+        "solar_rooftop"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "acc86654ace3b0bcf57d9df8",
+      "title": "DOE Cuts Red Tape for Household Solar to Help Families Save on Electricity",
+      "summary_excerpt": "DOE Cuts Red Tape for Household Solar to Help Families Save on Electricity Department of Energy Philippines",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE · 项目公告索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-01T08:44:58+00:00",
+      "first_seen_at": "2026-12-02T05:41:00.358152+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcVUtS0RnWFVsdGNmUTMtR0ItTUV4WW9fWTV5ZU9oQVYyTWtzRDNWVU9ySUZVd19WMV9hR09zRmVkZlBrMEN0N01MVm9lS2RNMXhoeDBJQzFUdW1HX3Jab2VFVHRhdE9NVm91OUdHQWdlcUZrSnZjX3MwbnNVNzBpWmhzd05UTkttUUxDbkN2UnhCLUJCSko0Vw?oc=5",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "9f8f3a68ed1fb2f442423203",
+      "title": "VinEnergo Breaks Ground on 126MWp Philippine Solar Project",
+      "summary_excerpt": "VinEnergo Breaks Ground on 126MWp Philippine Solar Project Serrari Group",
+      "publisher": "Serrari Group",
+      "source_label": "跨媒体 · 储能与充电",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-01T08:08:24+00:00",
+      "first_seen_at": "2026-12-02T05:41:01.627051+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb0NXSWxPeE9Jb0l0eThKMmsxeWtBX3VhVVBGaWQ5aGRmdXJscFl5WXZpTElDbjFqS0p4dVNjajBCdjFaREVWU3VOeTJheklLa0JMUUVJOWwxY0pZaDUtMWhSb21aVXQ4a3JmeWtobUZROUhNd2QtaWxtd1h3UFhJdGF1dWMxOUN5NFdmZQ?oc=5",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "e7e199838d92d5c7987cabb3",
+      "title": "‘Super El Niño threat adds urgency to RE push’",
+      "summary_excerpt": "As super El Niño threatens to strain power supply and drive up electricity prices, accelerating renewable energy development has become more pressing than ever for the Philippines, a think tank said.",
+      "publisher": "Philstar",
+      "source_label": "Philstar · Business",
+      "source_method": "rss",
+      "published_at": "2026-11-30T16:00:00+00:00",
+      "first_seen_at": "2026-12-02T05:40:52.382386+00:00",
+      "url": "https://www.philstar.com/business/2026/12/01/2573703/super-el-nio-threat-adds-urgency-re-push",
+      "categories": [
+        "power_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "8456065d662a844acb852293",
+      "title": "ib vogt secures PHP 12.8B loan for 290-MWp Mindanao solar project",
+      "summary_excerpt": "ib vogt secures PHP 12.8B loan for 290-MWp Mindanao solar project Power Philippines",
+      "publisher": "Power Philippines",
+      "source_label": "Power Philippines · 能源行业索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-29T16:37:37+00:00",
+      "first_seen_at": "2026-12-02T05:41:03.706633+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcHdGUGF0SVRYTWxoeTRpaFdobEFnTmVyTDZyalpHNHVHMTE4Uy1uVmpQSFlhRWlHYk9OUm4xQkJiUDA2aTdsTnZ6MzIxemxOZG5abGtUbi1BXzc1LWx3S3ZqTFpJSnd5eU9LRUxQdkpuS1dQSE14NlpGVmI5YXNvS2NGbnNRM1VFSVd5Mm1yR2p6M3pGMDFoTHdaMA?oc=5",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "fcb68ba5be611c5780a35d08",
+      "title": "Citicore eyes 2027 growth, solar projects come online",
+      "summary_excerpt": "Citicore eyes 2027 growth, solar projects come online Daily Tribune",
+      "publisher": "Daily Tribune",
+      "source_label": "Daily Tribune · 索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-27T14:26:43+00:00",
+      "first_seen_at": "2026-12-02T05:40:59.779218+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOTBrMEZPZW15OWFkR3U3aVc1WWRvR2tYUGM3VmNiWkpZNTh3VzFHVHZHbHFpOVhjbHY1RW84bnF0ZE5vcG9LaUtHbVdCVXcyY3dzbFp0cUI5dzg1Qi0tdEo5UmFYdjZ1OFA5SGhMcTdBQl9xQkNSOThHZGwwSzAzNV9BLXpSTnQxeHJwRU9Xdw?oc=5",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "4cc7263782ea4be75181c538",
+      "title": "USTDA Funds Study for Proposed Philippines Submarine Cable System",
+      "summary_excerpt": "USTDA Funds Study for Proposed Philippines Submarine Cable System Telecom Review Asia",
+      "publisher": "Telecom Review Asia",
+      "source_label": "跨媒体 · ICT 工程",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-27T13:18:46+00:00",
+      "first_seen_at": "2026-12-02T05:41:01.954175+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOamNPclVmM09obXZPWG5IbV8wQnUyejBnMGdrV2c2RXlzdHJKa1RyRUJ6ck9kMFRJakppZ3ktdms1ZWxEMHdCM2xuT0ZHem9VMThxcnFLM2o2QVRrTHBHSGo3dDFtNEt0aFRvUHpZUW5iZFppWnoyc0gzZWc1QUE1YXp1N1RRb0paS0szQ0dEaHp3dHhaTVF1bV9HR0o5VHdEbk56SHk2RlRnVUNIVFBISWFkN1o3Tk9FNW5sV19hQzBPWFk?oc=5",
+      "categories": [
+        "elv_fiber",
+        "ict_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "b016558e15248d52641be898",
+      "title": "PHP 2.27-billion Pambuhan port to support offshore wind buildout",
+      "summary_excerpt": "PHP 2.27-billion Pambuhan port to support offshore wind buildout Power Philippines",
+      "publisher": "Power Philippines",
+      "source_label": "Power Philippines · 能源行业索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-27T10:37:21+00:00",
+      "first_seen_at": "2026-12-02T05:41:03.706633+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZENFQ0lXNmZQeGY3c3FtRU1SbHJwUkMzOHZBWS1oR3ltSkhfSFVOUERILS16OXFPZm5BZzEtUzFFUDhmLVZHeG9sc0RFcklqdGVRNE92ckVMRTRXRzE2TGt0Smt2dV82eXlOUF9XNmFmQ1U5cjh3OWZkdW5kUWlKXzhoNnJTc2FRVUplV3lqSkZDbEZPN2s0Q0FR?oc=5",
+      "categories": [
+        "wind"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "fe359083c20c34dde263ea71",
+      "title": "ACEN targets 500 MW solar completion in H1 2027 as El Niño looms",
+      "summary_excerpt": "ACEN targets 500 MW solar completion in H1 2027 as El Niño looms Power Philippines",
+      "publisher": "Power Philippines",
+      "source_label": "Power Philippines · 能源行业索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-27T09:18:58+00:00",
+      "first_seen_at": "2026-12-02T05:41:03.706633+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUklvT2VBanIwVFFOcmRsSHN3R29TaTNudmh6ZjBBcUFEOHZlUFRqVTdCZnRvRm04UFo3cEhmN3gzc3RlbFhMS1R5TFltNmw2cUc2cTRDMXNGOTJqckNXU3JnT2tIc2tSQnZGbGJranZMenNTRWhFbnZCYWtqUXoxMjVxYjZlcS1sTFpCUUZuNUYxN2NoTzJIRm13?oc=5",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "87c5bbbc8ef07d4f653e6c22",
+      "title": "Citicore Targets 2027 Growth with Solar Projects Boosting Luzon Grid",
+      "summary_excerpt": "Citicore Targets 2027 Growth with Solar Projects Boosting Luzon Grid Daily Tribune",
+      "publisher": "Daily Tribune",
+      "source_label": "Daily Tribune · 索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-27T07:42:07+00:00",
+      "first_seen_at": "2026-12-02T05:40:59.779218+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS3pjUVEwWHNocjdxY0hhbmpmd3dVRTdod0swOUpuRE9Tb21RSldLNDFnTEVWQUM4WktFSGtYSHNJblRDeGdBRFFiWjloamVNTnVoMnk4YW9rc2tNT2ZmcW5KZUZNRHFKN21PZnROcFdyaGM0NWFvTFFQNWx5ZmxrenR4cTRUZms1anZtdnZWaVVBdHM?oc=5",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "8cb70426584d56414da6dd2b",
+      "title": "DOE Investment Talks Gain Traction as Ming Yang Eyes PH Wind Energy Hub, Filipino Jobs",
+      "summary_excerpt": "DOE Investment Talks Gain Traction as Ming Yang Eyes PH Wind Energy Hub, Filipino Jobs Department of Energy Philippines",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE · 项目公告索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-24T05:58:47+00:00",
+      "first_seen_at": "2026-12-02T05:41:00.358152+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNGNOU2V3TVFhY0lZSjdxUzNZaFJWalYyMlJnMmgtMG5LWGhKT1VBdzNtUzZTWDZscWtURjJKTTMxN0JXM3hYSFY1ZTROYlQzWmdES2JsdUExcWR2b2xpV25neXVjZ09RdWtaZWRLWkVESmtuUF8xLV92MnU3cHZnS1lBSlJGM254alg1eXN5YkduUDFteVVsQVlkSlJwaHFIU3BySDNsOA?oc=5",
+      "categories": [
+        "wind"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "5ac87cf47cf44af49f2f29c9",
+      "title": "U.S. backs 2-km Cagayan-Davao underwater cable plan for data center prospects",
+      "summary_excerpt": "U.S. backs 2-km Cagayan-Davao underwater cable plan for data center prospects radar.ph",
+      "publisher": "radar.ph",
+      "source_label": "跨媒体 · ICT 工程",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-23T08:27:41+00:00",
+      "first_seen_at": "2026-12-02T05:41:01.954175+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWp4N2FmTVlrMzF4Q2xnX3VER3ltdmMwUXI1THVmdTAzZzh5Qmw3T2h0ajI5T0FTYmV2STM0RDBaaTFVdFdIeWNMaW1oMGpLakpwZWZ6YTVuMGFJXzNMeVRxMFJlalJuTFJSdzhYQkZ4LTVoWDBZMXZ3OTRtdFV4N0U5clg2SFc1emdLajNldFZWWlRvRDRJTjl3?oc=5",
+      "categories": [
+        "datacenter"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "867a554ccc8185b9247ab197",
+      "title": "Trump seeks to penalize US companies that build AI data centers abroad, even as they face backlash",
+      "summary_excerpt": "Trump seeks to penalize US companies that build AI data centers abroad, even as they face backlash Manila Bulletin",
+      "publisher": "Manila Bulletin",
+      "source_label": "Manila Bulletin · 索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-21T01:51:54+00:00",
+      "first_seen_at": "2026-12-02T05:40:57.820589+00:00",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTDZBSW1aUEltaWZySXYzR2U2NU8xZ19Cdm1HNDFmcW1JWmcyUV96akRRRTZxbERBemwzMlpuV3IxbTdrLWZGTHdTMEFLV29wbkM0QmhrT0NvTnJSMnFreHBYeHJRQWVHWi1scGwxWXhRNlptLXZqeVVoN01hVWtuMjNkWktCbWpZMmpyS0EzQkhWMFlBTDNHWlNxb2VrRlh1c0dYdUEyRlFBVUJzbGlzdGFWVlRjLWVSQl85OXlmcC1TMkxn?oc=5",
+      "categories": [
+        "datacenter"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "62fc61cf947b1ca3d54d469a",
+      "title": "US trade agency to support Philippine’s Infinivan on new domestic subsea cable project",
+      "summary_excerpt": "US trade agency to support Philippine’s Infinivan on new domestic subsea cable project Data Center Dynamics",
+      "publisher": "Data Center Dynamics",
+      "source_label": "跨媒体 · ICT 工程",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-20T08:00:00+00:00",
+      "first_seen_at": "2026-12-02T05:41:01.954175+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMmp1bnJwTHZXMFNIQzl2ZDJzUW1rZTh6UGxTZVJNTVlsQzZnRHNQUXJUY0tXODlIM3hxbldVSFBhVDliSk9Kb1gxZ0lYYVhlLVY3OC1QdjBPREJkdmEtN3lZQXgycTY0OG1TZzlZeGtBNktHd0QwREdkbmJtM1l2dU1uWjdjbmE4ckdWZDJueXZCdlpkUkJhclc0azlKbE5Wb2w1QnFkdVQ0eXFqN0tUUV9yZDdLOTBYVkxLeVdIMWlreTNtZDVtOQ?oc=5",
+      "categories": [
+        "datacenter"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "b9ccad0bb7dbea22399dc7e7",
+      "title": "DOE wants Batangas as top site for data centers",
+      "summary_excerpt": "DOE wants Batangas as top site for data centers Manila Standard",
+      "publisher": "Manila Standard",
+      "source_label": "Manila Standard · 索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-18T08:00:00+00:00",
+      "first_seen_at": "2026-12-02T05:40:59.244388+00:00",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWVRHeVU4ZVhncGVnZ3RhX3ZCWS1jSjVXMWZfS2JnTGhOWUhoRVo1aW1xeTFRS2NSSTlYRjh6WC1BbDhMYklhYzlCdlhZTWluemJRaUNJcnNlN2duc01HMjZiVktsb3JzOVNCMWFqTG9LV01TZUU5MElxcHQtWlY0X1pTa0tXM3kzTTJqWjBjaTEyX1l2NDBna2hqYkkySVk?oc=5",
+      "categories": [
+        "datacenter"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "1feae529cb2b05babc5b4e67",
+      "title": "Renewable energy captures 79% of BOI approvals at PHP 745B as DOE pushes project development",
+      "summary_excerpt": "Renewable energy captures 79% of BOI approvals at PHP 745B as DOE pushes project development Power Philippines",
+      "publisher": "Power Philippines",
+      "source_label": "跨媒体 · 储能与充电",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-18T08:00:00+00:00",
+      "first_seen_at": "2026-12-02T05:41:01.627051+00:00",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYlptQVJqdHpjVTlZdEZwbU1DNkdoMWp3NjdkNHVMbVVhWHdFVXA5Ynpoc0RScFJvZFVEa29vYXNMakJQeVAybjdDWHo0alZ0Q3lVWnZvaVE3czlKSTgwOXlDZHNDZTZuS2x0aEUydnhVcTh2VW9iTUxYdWYtcE12ckdJamVPbmRGSklGSmZQVTJUdVp5Tk13ZWRBeUo1ZVBxM0p4eUhSOXA4elFuc3pSZko0NTdRMndUckZCOFR3?oc=5",
+      "categories": [
+        "power_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "c716454e1e2f4fcb0640c9b7",
+      "title": "Philippines among Southeast Asia’s largest Chinese solar buyers amid energy vulnerability",
+      "summary_excerpt": "Philippines among Southeast Asia’s largest Chinese solar buyers amid energy vulnerability Manila Bulletin",
+      "publisher": "Manila Bulletin",
+      "source_label": "Manila Bulletin · 索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-17T08:00:00+00:00",
+      "first_seen_at": "2026-12-02T05:40:57.820589+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQk1lNmpzSk9jbndVbjByS3psNzBIYWhQZHhLWG5Dc19vcFZ5TmMyWTNTMHpzcDlWVG1kcVdtTVVMTFIzT0hkMmxUQ2JRNHgzVXdCaWNPOE9iWlBCblBhcmJNZnBPYmdKYUktdGNxRXZocEhqNVFod3RNeFphNlJ5aGtjZWNnQzNqLTd3RUtmZTVTVXpfbk43alRQVVM0YU1CVG0yRjlZZjdtUmowU0lHdXRKVnltMEpF?oc=5",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "9d3278b47778c623c0aad518",
+      "title": "Visayas power grid remains tight despite plant restarts",
+      "summary_excerpt": "Visayas power grid remains tight despite plant restarts SunStar Publishing Inc.",
+      "publisher": "SunStar Publishing Inc.",
+      "source_label": "SunStar · 索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-15T08:00:00+00:00",
+      "first_seen_at": "2026-12-02T05:40:58.957102+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNHBCckpTTHRzV0I1ZWZuSFlkd2dnNW1peC1tNFJiNmpQaE1pamY5bGt5Y3diUlpGSkozdlRvOV9ndEcxZFZrcTlYX0JzVlY4WnNRQzQxbHhlc0pHcjBwMXZyNkhtQTMteHZZN2o1QjlNOVVTVVp1dGlXcFQ4MHdZY0NRODRqa1hqOW1HYy1oWGjSAZ4BQVVfeXFMTmRuSkctSTFpN2pJZGZVUTdrZHBrN0NyMUlLM3JiOGptOTVHZTZLb01Ma091dFBMRFdhT3RpS3F1MDVXOWNPV3RsaVdDdVpNVVp5UENLV3ZDWlJ5cHJrRE5rbTJDUHpOcVkzRXFVdE9LT3oycU8tLWQ5dDJtMmZrVG9VT3RPUFZ6VkJSTnR2ME1HTXJRcV9vcHBYRk02NUE?oc=5",
+      "categories": [
+        "power_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "39a1b7e305a1dbf41543131c",
+      "title": "UK's Octopus Energy enters PH with investment in 450-MW solar, 350-MWh storage pipeline",
+      "summary_excerpt": "UK's Octopus Energy enters PH with investment in 450-MW solar, 350-MWh storage pipeline Power Philippines",
+      "publisher": "Power Philippines",
+      "source_label": "Power Philippines · 能源行业索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "first_seen_at": "2026-12-02T05:41:03.706633+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdk1FV2pkeURHelFoWVk3a2VKUzVRNTNjejNlVE94SmFpbXR4Y1hXRU1jejkzRDZxc1djU0NYR0d5d3NmaXZYeGRhcmRSbjNFWThuQ09JamZyQ09xRHN2UThsV2NnOEFRWkRUd0hyRnFhcjNlLVV6RW5oSDlmOHhnbFJuSWgxZkExVG1YbGQydkpNSHgyQmlzYjE3X0MxT2Nmdkh6UDNkSFVudVNTWS1BYXVKUnIxUQ?oc=5",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "a2e89c16f9b159176804f855",
+      "title": "Octopus Energy Opens $600 Million Asia Fund With First Philippines Solar Deal",
+      "summary_excerpt": "Octopus Energy Opens $600 Million Asia Fund With First Philippines Solar Deal ESG News",
+      "publisher": "ESG News",
+      "source_label": "跨媒体 · 储能与充电",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-10T08:00:00+00:00",
+      "first_seen_at": "2026-12-02T05:41:01.627051+00:00",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUZ0g5Vm5fOFctaHpLUFdSeVFtOUFrcjFNVWFiaE9RSjZfOTBtNkJVLU9rbXY0WE1BeTNvS3RuNmduVkt1OVRybC1iMjl6WFdTUkJuTWRoSnRGVXVIa1pfUDgwemRnOFRZUW5wT2JXcUdlMUJ1?oc=5",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "4f54f994a3493039d0126338",
+      "title": "PetroGreen, Ming Yang sign offshore wind cooperation deal",
+      "summary_excerpt": "PetroGreen, Ming Yang sign offshore wind cooperation deal Manila Standard",
+      "publisher": "Manila Standard",
+      "source_label": "Manila Standard · 索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-09T13:03:32+00:00",
+      "first_seen_at": "2026-12-02T05:40:59.244388+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbWxlQ2g3bUhOU2I0Rld1SWtyek9HYU1hbF9La243Z3FGbGNQTXI5eUx0ZHY5REc2Q1NKd2htUTMtajYtRUdRMVJUYm9JRllwbFlzNEFZcnY1M0ltMjVkMlFMcWpvZTZCTEJxaDlvaXdfRVVMTmpaTWt4YkgxSEZ3WkY1cU5QNDE4cVI5VU5rQmNnZ094SW9HUVhnSUliTTl2ejRxenBxcjBfTDQ?oc=5",
+      "categories": [
+        "wind"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "6306af32470f1adbae082ad7",
+      "title": "Upgrading power grids to accommodate renewable energy is a key issue at climate talks",
+      "summary_excerpt": "Upgrading power grids to accommodate renewable energy is a key issue at climate talks Manila Bulletin",
+      "publisher": "Manila Bulletin",
+      "source_label": "Manila Bulletin · 索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-09T08:00:00+00:00",
+      "first_seen_at": "2026-12-02T05:40:57.820589+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaElVTVFaSHBGWDB3RjZURjczZXRfb3VmWXViNzl0bVpXNjZqeG5DSHpoYlhuNDUyaU4wci03REU4VVUybmRCSXpuR3ZGMHFIYmotTVpTSkU4dDNDMTg2LXBHcFRrLUJ2cVZMWnA5UF96dTVCSUdCRGRsSzRQTExWVkRvSS0zMnQzajZXb3FyZjlmYXFhRHk0bTRXeUswTEtGVkFBTG9SeTNkUkVmRzRYTmtrWVI?oc=5",
+      "categories": [
+        "power_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "67ec79244b078772e36de38e",
+      "title": "DOE Investors Guidebook for Data Centers and IT Manufacturing Facilities",
+      "summary_excerpt": "DOE Investors Guidebook for Data Centers and IT Manufacturing Facilities Department of Energy Philippines",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE · 项目公告索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-09T08:00:00+00:00",
+      "first_seen_at": "2026-12-02T05:41:00.358152+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbUF6T0ZPMDFoSHBTZEFNa2NXUWZKQ1dmci1aTFEwSUNvYmV0clE4OTJzNEEwNGhicXBxMDBQclVXLWFBeW8wU0tSRkxJTzg2dW1Ga093TFY0Qm1yWGV3WGx6UkgwMnp6TWd2eFV3SWtBVWZnU3QzWGxTeWQ5MXplYnZlZWp2YkY2QmxheHdTOFY2bTg1NUE?oc=5",
+      "categories": [
+        "datacenter"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "82021372e5965ed06bb0563c",
+      "title": "PetroGreen, Ming Yang partner to advance 2-GW Ilocos Norte offshore wind project",
+      "summary_excerpt": "PetroGreen, Ming Yang partner to advance 2-GW Ilocos Norte offshore wind project Power Philippines",
+      "publisher": "Power Philippines",
+      "source_label": "Power Philippines · 能源行业索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-09T08:00:00+00:00",
+      "first_seen_at": "2026-12-02T05:41:03.706633+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRUpmTWRMbVJ1TUxNWGlEdFhuNzlXZzYxRGg0VFdCTzNTUzI2cWFtd0t5Y2VoS2ctNldtNWtZWkR3TFAxZFd2N2g4WHpTc2x2eXVWVjlRQXhuSTdrVUtHcFVvaDYwYXBfMGJPSWhVRnFuaU1pWnVmY0o2Y3RsYkFMbWZ4TmEwTzlJUEZHb1JDdlZXdGRCalMtYlg5ZW11N0R2RURpNm1CLW1IOEFnWnc?oc=5",
+      "categories": [
+        "wind"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "2fbef219b491c509d9f49ab5",
+      "title": "Protesters break into Microsoft data center site in Amsterdam as Europe's backlash spreads",
+      "summary_excerpt": "Protesters break into Microsoft data center site in Amsterdam as Europe's backlash spreads Manila Bulletin",
+      "publisher": "Manila Bulletin",
+      "source_label": "Manila Bulletin · 索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-07T08:00:00+00:00",
+      "first_seen_at": "2026-12-02T05:40:57.820589+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOUMxSlI5dEs2MldUUTlxaGF2by1uc2VkdThmZXFfeGo3VFNIWU5oUGk1eTRCV085akJObHVHSlBNVTJpeE1nU0hXSkFKXzFpX3NDak5ra21NNTR0eV9lR1NsMkg5ZDA2a1VqcUNDcGhCQldwd1l6YUJuLTZMWTZjRHpTWjBERVhWRkNkbVY4WG9CanVhQ0xGc210R215Sk5nVjJVNjBNYlV0M0Nrb0RPTFFLelFBQ3U2NXc?oc=5",
+      "categories": [
+        "datacenter"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "a837f49b3e32f4b9e4652109",
+      "title": "BCDA Explores LNG Power Plant to Cut Costs and Boost Reliability in New Clark City",
+      "summary_excerpt": "BCDA Explores LNG Power Plant to Cut Costs and Boost Reliability in New Clark City Daily Tribune",
+      "publisher": "Daily Tribune",
+      "source_label": "Daily Tribune · 索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-05T08:00:00+00:00",
+      "first_seen_at": "2026-12-02T05:40:59.779218+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdWlRekswdXRTbnEzdTAzQS1EazdtaXlLZWFoUVNkN2FCc1V1Wl91REtmZnY0WGptVnVnbVp3bWFSeW1JNkxTWG9hZ0ZPYUk0SWNHeE0wdUZEWG9FMmkxbU1UZzJSUERqbnJSTGFUVVJCdFoyZmZRX2JwSnBTT0NHVEZn?oc=5",
+      "categories": [
+        "power_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "5af10cc868e57a958e7daa7e",
+      "title": "BCDA, companies to assess proposed 40MW power plant, underground ICT network in New Clark City",
+      "summary_excerpt": "BCDA, companies to assess proposed 40MW power plant, underground ICT network in New Clark City Daily Tribune",
+      "publisher": "Daily Tribune",
+      "source_label": "Daily Tribune · 索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-05T08:00:00+00:00",
+      "first_seen_at": "2026-12-02T05:40:59.779218+00:00",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbXRWeXVFX1NjYklIODh6dkF5UE5iQ2ZkbGt6ZF9iaFZYcGItUDlyWlpJMFZ6ZUgwcExEZGVIdnVIWGJlZ2F0bDVFWUd6SlZTNl9MTWNqc1YyWmNfdXRSaXFmWGVFYmhWemdUVTVLeGRWT3hab2pUZW9JZFkwS2NaUzFSb2F2V3F3bnNLaVNFa1pSUVNEM29LWXRSRlZnaHUwZkkxVjlxdzVGQ3B1U293MkQ0dHRtczh2QXNFekZCQ3ZoLWZy?oc=5",
+      "categories": [
+        "power_other",
+        "ict_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "7fcfc6652d1a539aa6e9cedc",
+      "title": "AboitizPower unit plans PHP 750-million investment in Bukidnon solar-storage developer",
+      "summary_excerpt": "AboitizPower unit plans PHP 750-million investment in Bukidnon solar-storage developer Power Philippines",
+      "publisher": "Power Philippines",
+      "source_label": "Power Philippines · 能源行业索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-05T08:00:00+00:00",
+      "first_seen_at": "2026-12-02T05:41:03.706633+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeW5wSXY2Rjg5LTlMOTkzOWhkTlVqNnJuMjRoeGx0N1dpdmtvLWdjaVZ1TzM4MjB0bS03bnVYU0NvcVF1UG5qc1dsdnAzU0I3cnN2NDZCMmx6YXVtMlpLWmNhZUdIeFVSenN2V2YzTVFPSTY1M3JGU255ejZ6SDRra3lFWkxKVWtXVjIzdGRKWHIxTk9fVUkyRlJLUGtyMjMtREUxeDJTZGoyZ2J3WTF1MFZzZDhhWGM?oc=5",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "9a41cafe684d1d0d1ebac67e",
+      "title": "Bid Bulletin No. 3 – Bid Submission for the Supply, Delivery and Commissioning of ICT Equipment and Support Facilities including Warranty and Services",
+      "summary_excerpt": "Bid Bulletin No. 3 – Bid Submission for the Supply, Delivery and Commissioning of ICT Equipment and Support Facilities including Warranty and Services (PPP) Center of the Philippines",
+      "publisher": "(PPP) Center of the Philippines",
+      "source_label": "PPP Center · 项目索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-03T08:00:00+00:00",
+      "first_seen_at": "2026-12-02T05:41:00.641725+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOT0JkMTh0N2FMMWlVWS12cEI3aXkwT0JXMVBlVUJiaG1DN1hTZnBNUGVYazFYQlMwNTdQQW8wNk1TOGhEOXVDLWZ6WXZESWhCNmR2RkwyU1pNLUVQNlNuU0p1V2p0cTVOYlVnNjFJeldVSDlZRGJCUlBpeE55SmxURzk0RDdrbTRVTmczTk5YU1BvdGdkbllUSlE2YW1vM2RZSHVxblpkYXhnN09YSXNadEViWTh5WVBvR1hLWE9vU1dyTHFsbVNuYTJXYXA1c3ZmV1A4WnpMd1A4LUVodHBqYXJQTzhSSkNjRXd2cXl2RTQtTlZ2NVJ5THlXTkNrVEM0aVZtaHl0LWJOeHhRcmVjYWNB?oc=5",
+      "categories": [
+        "ict_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "cbb667664215f7f4759d8986",
+      "title": "CLA Mall rooftop solar system to generate 860 MWh annually with Peak Energy",
+      "summary_excerpt": "CLA Mall rooftop solar system to generate 860 MWh annually with Peak Energy Power Philippines",
+      "publisher": "Power Philippines",
+      "source_label": "Power Philippines · 能源行业索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-03T08:00:00+00:00",
+      "first_seen_at": "2026-12-02T05:41:03.706633+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc2I5ellHbDBmRlB0UU53Q0lTVVdRUzYyUXRySGtMMEJEVkc3Z3VXdmZEZVIzaktjeFVqNHRuRjdnSE10MVIxOXVMbDR5aWhCYkZQc1FVbDNuamU4SmR2RjRvdnBSU01KM2lVd0VNNTZWc1U1RVJfVUIzX0FBTkREUDlBNmp6ek1UTW1UZFZISUdvUENBa3Z5bTRYTVUzT2tQemhISl9PaFE?oc=5",
+      "categories": [
+        "solar_rooftop"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    }
+  ],
+  "generated_at": "2026-12-02T05:40:52.023408+00:00"
 }
