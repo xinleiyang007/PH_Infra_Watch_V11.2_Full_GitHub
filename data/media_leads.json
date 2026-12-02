@@ -443,6 +443,28 @@
       "verified": false
     },
     {
+      "id": "5cb3154ae08a7fc7b7e98b99",
+      "title": "Enhanced ASEAN Power Grid agreement enters into force after all members sign",
+      "summary_excerpt": "Enhanced ASEAN Power Grid agreement enters into force after all members sign Power Philippines",
+      "publisher": "Power Philippines",
+      "source_label": "Power Philippines · 能源行业索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-18T08:00:00+00:00",
+      "first_seen_at": "2026-12-02T05:43:54.472772+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT0NUQ0pNMmNYaGlUUmQ1dGNMbFJHN1czM2dTeFdrT01SOW5qd1gzNVozUkptbGZvVUR6U1cxMEtmcThVdkFnTjVPY2g0dXNhTUR4dnU0VXJRMFlYVHdCTDgyZndfTVBMMTRVT0JQSDVhYUJ4Rmx1Z1FoZFlEWndiTF9tR1dPUEJHcTV0ckVnbUNaVVNlallvYUVBbFBiUUtIUV9renJUbjRLUQ?oc=5",
+      "categories": [
+        "power_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "c716454e1e2f4fcb0640c9b7",
       "title": "Philippines among Southeast Asia’s largest Chinese solar buyers amid energy vulnerability",
       "summary_excerpt": "Philippines among Southeast Asia’s largest Chinese solar buyers amid energy vulnerability Manila Bulletin",
@@ -750,7 +772,29 @@
       },
       "body_status": "not_fetched",
       "verified": false
+    },
+    {
+      "id": "cd73385dacad22740c7ebf29",
+      "title": "List of 97 Telecom Operators Startups in Philippines & Market Trends (Nov 2026)",
+      "summary_excerpt": "List of 97 Telecom Operators Startups in Philippines & Market Trends (Nov 2026) Tracxn",
+      "publisher": "Tracxn",
+      "source_label": "跨媒体 · ICT 工程",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-02T08:00:00+00:00",
+      "first_seen_at": "2026-12-02T05:43:52.626044+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaHpOdnQwU0puS01rakpOSVI0SmFacDdScXl3dG11OUp0SlBPMjl0MDVweWRCa2xULTE5ZENDTnRSd3FyUGlxbDRlZ3BIVG54Z2NtUEdVaFZTZnY3c2ptaktDQURSSTdFcXl1NW5zWEJyTHduY1RzRV9YQ0NVbzFjbTZVbkNfUzdfaS0wTjlQYnowQ1A0QkdCNDBBY21XWUg5TkJiMkNwTDhtaW1qWjVXM1ZkRERfS3c?oc=5",
+      "categories": [
+        "ict_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
     }
   ],
-  "generated_at": "2026-12-02T05:40:52.023408+00:00"
+  "generated_at": "2026-12-02T05:43:44.259797+00:00"
 }
