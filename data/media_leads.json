@@ -2,6 +2,294 @@
   "schema_version": "11.2",
   "leads": [
     {
+      "id": "8540547a40963949ae4420fe",
+      "title": "Pagbilao flooding due to heavy rains, drainage woes – developer",
+      "summary_excerpt": "LUCENA CITY — The developer of a proposed solar farm project in Pagbilao, Quezon, has attributed the heavy flooding that hit parts of the town on Tuesday to prolonged rains that overwhelmed the community’s drainage system. In a statement sent to the Inquirer on Thursday afternoon, Citicore Renewable Energy Corp. (CREC) said the heavy rains",
+      "publisher": "Inquirer",
+      "source_label": "Inquirer · Newsinfo",
+      "source_method": "rss",
+      "published_at": "2026-12-03T15:41:45+00:00",
+      "first_seen_at": "2026-12-03T10:13:54.830540+00:00",
+      "url": "https://newsinfo.inquirer.net/2351321/solar-farm-developer-denies-responsibility-for-flooding-in-quezon",
+      "categories": [
+        "solar_ground",
+        "power_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "a6654a4c75f6b5076cf72dea",
+      "title": "Ombudsman to file plunder case vs Legarda, Leviste over failed solar projects",
+      "summary_excerpt": "MANILA, Philippines — The Office of the Ombudsman on Thursday announced that it will be filing plunder and graft charges against Sen. Loren Legard and her son, Batangas Rep. Leandro Leviste, as well as former Energy Secretary Alfonso Cusi before the Sandiganbayan in relation to P35.8 billion worth of solar energy contracts. In a press",
+      "publisher": "Inquirer",
+      "source_label": "Inquirer · Newsinfo",
+      "source_method": "rss",
+      "published_at": "2026-12-03T14:27:18+00:00",
+      "first_seen_at": "2026-12-03T10:13:54.830540+00:00",
+      "url": "https://newsinfo.inquirer.net/2351272/ombudsman-to-file-plunder-case-vs-legarda-leviste-over-failed-solar-projects",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "fcbc8fe708c0c9a115ce37b6",
+      "title": "GWEC presses DOE to hold 3.3-GW offshore wind auction in January",
+      "summary_excerpt": "GWEC presses DOE to hold 3.3-GW offshore wind auction in January Power Philippines",
+      "publisher": "Power Philippines",
+      "source_label": "Power Philippines · 能源行业索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-03T09:07:34+00:00",
+      "first_seen_at": "2026-12-03T10:14:02.416511+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeXV2N0p6ZTFTeVNJSmpvY3ZUUFBSeTc4VU5rTkpsUnc4VmtYRGJCYVFNZXJHeEZiYjBGb01zcXRTNGR0NHYzWUZhd082Ynp0cExoNmVfRi1LNkVad01waFlMdVY4ci1QVzVJa3h1QmdtbVh5OEMxbzBKSEwyRjV2ekRCVVJsYW1sUmYyQVNibnM1MXlWTE1EQVVB?oc=5",
+      "categories": [
+        "wind"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "de5fcd081cb9d320bcebd7df",
+      "title": "Levanta, Citicore advance 56 MW Camarines Sur wind project with EPC, turbine contracts",
+      "summary_excerpt": "Levanta, Citicore advance 56 MW Camarines Sur wind project with EPC, turbine contracts Power Philippines",
+      "publisher": "Power Philippines",
+      "source_label": "Power Philippines · 能源行业索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-03T08:04:02+00:00",
+      "first_seen_at": "2026-12-03T10:14:02.416511+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHpjamU4N0RGVUZ6aXMyWEhMZUZaeFhOakh1WkZ6VEFyN3pSSzJnN2Vzd1ZFQjZlOWcyeHFGbFFRQlRPT0tlX3hGRzBpWWx4R01Ocm40OTl5SXJONnUzOEtxTVdSM3lTdmhpTjltZzhudFFkZmxMU2ZmaXFjSmtCWnpXbkdTUHgzNHN0ZjZYT1ptaGhudkpwQXNCVERkY19zVGZfa2RUMUtJd0dyOFJ2ZWRVVzI?oc=5",
+      "categories": [
+        "wind"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "7a5602fe42a9c81d7f720272",
+      "title": "Ombudsman orders filing of P35-B plunder case vs. Loren Legarda, Leandro Leviste",
+      "summary_excerpt": "The Office of Ombudsman has ordered the filing of P35-billion plunder case against Senator Loren Legarda and her son, Batangas First District Rep. Leandro Leviste, and former Energy secretary Alfonso Cusi over the alleged failure of Leviste\"s firm to provide solar power as provided under its congressional franchise, Ombudsman Jesus Crispin Remulla said Thursday.",
+      "publisher": "GMA News",
+      "source_label": "GMA News",
+      "source_method": "rss",
+      "published_at": "2026-12-03T08:02:10+00:00",
+      "first_seen_at": "2026-12-03T10:13:50.597811+00:00",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1011562/ombudsman-orders-filing-of-p35-b-plunder-case-vs-loren-legarda-leandro-leviste/story/",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "5c95e44b40f92cbcee22a397",
+      "title": "Citicore, Levanta to develop 56-MW wind project in Camarines Sur",
+      "summary_excerpt": "Citicore, Levanta to develop 56-MW wind project in Camarines Sur Daily Tribune",
+      "publisher": "Daily Tribune",
+      "source_label": "Daily Tribune · 索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-03T08:01:49+00:00",
+      "first_seen_at": "2026-12-03T10:13:58.290604+00:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNGstOWRnZmMzOWR3a2hPeFREV3FtZnRHbzlnYjNta29xTjdZUmNVTjBhZlRYckpnRGx4UGFYM09fMEJibi1ZanRSRDU3OVVzMV9wN2x4UE51SllnSXRMM1NDdzIyWHE0Y1ZxcVhIZkdTSGt5UXV4TGRTWFh2ZnJ2TW1ZbXZVRG10ODJBc3E3azJwUlc0Tm5FUTNUWTFlUQ?oc=5",
+      "categories": [
+        "wind"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "eaa16a29e15c89be04acb24c",
+      "title": "NGCP’s massive energy storage system plan backed by regulator",
+      "summary_excerpt": "MANILA, Philippines — The National Grid Corp. of the Philippines (NGCP) has secured regulators’ backing to pursue battery energy storage systems (BESS) following a top executive’s proposal to roll out a P700-billion plan to stabilize electricity supply and lower power costs. However, the Energy Regulatory Commission (ERC) said that power generation firms would still be prioritized",
+      "publisher": "Inquirer",
+      "source_label": "Inquirer · Business",
+      "source_method": "rss",
+      "published_at": "2026-12-03T02:30:00+00:00",
+      "first_seen_at": "2026-12-03T10:13:50.186606+00:00",
+      "url": "https://business.inquirer.net/623757/ngcps-massive-energy-storage-system-plan-backed-by-regulator",
+      "categories": [
+        "storage",
+        "power_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "c53909f06176b9b7896d2d4e",
+      "title": "Aboitiz Foundation taps Schneider Electric for remote solar monitoring in last-mile schools",
+      "summary_excerpt": "Aboitiz Foundation taps Schneider Electric for remote solar monitoring in last-mile schools Power Philippines",
+      "publisher": "Power Philippines",
+      "source_label": "Power Philippines · 能源行业索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-02T17:16:54+00:00",
+      "first_seen_at": "2026-12-03T10:14:02.416511+00:00",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUVJOQnVycGRqd3dyTjByQjU1c1BmdXpLSFZDdjlVQTZaZElRckpWSFNuQ1NkZDRHTi1Wa0hMenpkcWV2RVNBNDRKNTVKYm1CazJ0U1JDU3Fpb1dHcjVuSU9CWFBOTUZjSVlGeW8yWWFLOFhjSmEtZFVUQkJ2OUdhRjk0aUlvRHZucGM5YS1yNWlFUzJqUzNaMDQ0WTdZWDNIUGJkcWxJQlFvbGUzMVN4NzZEU2docjI3b0w0NUpB?oc=5",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "22a5c8392c375ebf80462b95",
+      "title": "Visayas energy storage projects move forward",
+      "summary_excerpt": "Visayas energy storage projects move forward BusinessMirror",
+      "publisher": "BusinessMirror",
+      "source_label": "BusinessMirror · 索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-02T12:57:48+00:00",
+      "first_seen_at": "2026-12-03T10:13:56.935072+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSzgxRTdhS1pvcHdnc2JjMi10MFpXcGt5cmRTSjhoZHRuVTAyUkFoVGU2MV9PcEI3NmZpamk2Z0pOYnhzNVI2cFpLX29nbzZ6MHc2dmJyOHZCX1pCSVNPTlNDMWpwSzNEN0RxQ3kyLUNqM3hVV1pKTWMxQTQ3emlXd0sxZmFBN01lUWo2LWRvZw?oc=5",
+      "categories": [
+        "storage"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "2c53f71042e1b62b60476069",
+      "title": "Visayas power grid on yellow alert again on Wednesday",
+      "summary_excerpt": "Visayas power grid on yellow alert again on Wednesday BusinessMirror",
+      "publisher": "BusinessMirror",
+      "source_label": "BusinessMirror · 索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-02T12:55:55+00:00",
+      "first_seen_at": "2026-12-03T10:13:56.935072+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTUc0Yll0ZjVTaWZJMEMtX3VNajRnTGdMWjYtTUZxdlFSZ2F5TWVtcFNQU2dtcHFEUGdoZmtXR0FzNGNkVTRxOGJKc1hCdUFtYnNLZmRVRTIwcmdTSWZGU1YzR1BWeE0xTUFuVC03N2JzOE53cXYwbTNJa2Vjbkk3dGRIQktvT2pnbEVyeTdGTkpwM29MaWNhY1lhMA?oc=5",
+      "categories": [
+        "power_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "3e57ddf63bb83493cefdea4d",
+      "title": "All Electric Vehicle Charging Station..",
+      "summary_excerpt": "All Electric Vehicle Charging Station.. Department of Energy Philippines",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE · 项目公告索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-02T08:28:55+00:00",
+      "first_seen_at": "2026-12-03T10:13:58.942694+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ0lSQTF2eW5UT3lkb1JINFJIckl5anhNLVFRYnRySzNEdEkyY29ZUzlYa0JmRl9ZazhrN0ZqaFhNV2VrWXhfR0k2V1lYUVZpNGROWTc2cHdjN1hzemlPdjRmdHUydWxiSWdWTTcwUVdwbnc5MjRPMFh3WFJGeU5zM3gzWllyZFYzN1VTUnZyOUViRG1ZYUZNdk5fSlJJRzhfaGxsZ1lsaWtxaDdCNTJ3S0VmeVJpay1JYjVvTE13WDhJWEloTjhfNVduNnctMTI3?oc=5",
+      "categories": [
+        "ev_charging"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "76dd95bbe19e15dce8dcc17c",
+      "title": "Cebu-based TechFlow introduces dedicated EV charging solution for condominiums",
+      "summary_excerpt": "Cebu-based TechFlow introduces dedicated EV charging solution for condominiums Power Philippines",
+      "publisher": "Power Philippines",
+      "source_label": "跨媒体 · 储能与充电",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-02T05:06:20+00:00",
+      "first_seen_at": "2026-12-03T10:14:00.286813+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb1QxVC1naTdRc2wySl81X1NrOWVkZE1oN0hOZzBocHIxZ0RkX3haT28yOFNrNHVJYi1teHFnVF9oLWVrdHJXRXBhekdjNi03LXFuQUcwOTZWR1NKdUY0RHBIaDVOWVl3Z2dXay11R1JGSkxiOXMxVUNlRWlWSDROazBRV2dpNy1NZkpRSjh2RGV6cVJaaXdrcWJJa3JYNjAxN3h4VzZmNTZnYjJS?oc=5",
+      "categories": [
+        "ev_charging"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "7880166de2944ed938c61a56",
+      "title": "ERC issues energy storage rules, caps NGCP battery reserve provision at 10%",
+      "summary_excerpt": "ERC issues energy storage rules, caps NGCP battery reserve provision at 10% Power Philippines",
+      "publisher": "Power Philippines",
+      "source_label": "Power Philippines · 能源行业索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-02T05:04:40+00:00",
+      "first_seen_at": "2026-12-03T10:14:02.416511+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQmxxWmVvclJ5NHUxT2FMU0g5RURuVm1vSUV1SkJVVm1SWmMtN29oUGRVT2FCQjE1X3JVMGtEanFYQzUyMmtLdnN6WjJtdWFsZ042bmVLMVdTbnBPU1REN0x4MXdiRXpDanM5ajBYcEtKWnNiMWcxSHZWVVZSV2Ztd2hGWFlROWZiQnFfTEQ3M0VSb1VlZXEzWHhlbFIwdmktREFHeGlB?oc=5",
+      "categories": [
+        "storage"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "386ffd55f70ad0593c19e6c3",
       "title": "Okada Foundation donates PHP 10 million to bring solar power to remote schools at the Star Magical Christmas 2026",
       "summary_excerpt": "Okada Foundation donates PHP 10 million to bring solar power to remote schools at the Star Magical Christmas 2026 Manila Standard",
@@ -311,6 +599,29 @@
       "verified": false
     },
     {
+      "id": "07c0ce4302f6b5c26e9e9fde",
+      "title": "VinEnergo Breaks Ground On 126 MWp Solar Power Project In The Philippines, Advancing Strategic Cooperation With The Department Of Energy",
+      "summary_excerpt": "VinEnergo Breaks Ground On 126 MWp Solar Power Project In The Philippines, Advancing Strategic Cooperation With The Department Of Energy 巴士的報",
+      "publisher": "巴士的報",
+      "source_label": "跨媒体 · 储能与充电",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-27T04:30:00+00:00",
+      "first_seen_at": "2026-12-03T10:14:00.286813+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPQ0NfbDMtS3FmQi1QNlVLbTdLYy0yazBQY29GSEpXNng5bndXeDBkaC00V1pwWjVTWXRkWENJanZMV0hieU9ieEo1NmRNSHJJYTN0R215ZkdIZ3p1MnJQbVo4S3ZFb3BnaVoyRVllOEI0cDd5Z3R1V0N2YW9PYXBwWVZ6ZXJvNDUzVkJTSUNqcXBZd2FrYkoyRkpmZ3FYZFVJN0d4TVpJS3pMRlRzc0F4TkI0UG90V2FVb0hPOHdrYVAxYVZTa1BUS2k1T1NwTUQzY0pqSlJZdXNTN3FlR0RDWXRJT3BlbWtvbzM2Wjhia3RJdVFKT3dTRHV2aGw4cExMZ2hQbjc1MXBvZGk5ekJ3ZmNaQllXUQ?oc=5",
+      "categories": [
+        "solar_other",
+        "power_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "8cb70426584d56414da6dd2b",
       "title": "DOE Investment Talks Gain Traction as Ming Yang Eyes PH Wind Energy Hub, Filipino Jobs",
       "summary_excerpt": "DOE Investment Talks Gain Traction as Ming Yang Eyes PH Wind Energy Hub, Filipino Jobs Department of Energy Philippines",
@@ -322,6 +633,28 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNGNOU2V3TVFhY0lZSjdxUzNZaFJWalYyMlJnMmgtMG5LWGhKT1VBdzNtUzZTWDZscWtURjJKTTMxN0JXM3hYSFY1ZTROYlQzWmdES2JsdUExcWR2b2xpV25neXVjZ09RdWtaZWRLWkVESmtuUF8xLV92MnU3cHZnS1lBSlJGM254alg1eXN5YkduUDFteVVsQVlkSlJwaHFIU3BySDNsOA?oc=5",
       "categories": [
         "wind"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "6dbb0839dd2b0d7bf5abe17c",
+      "title": "Watts the catch: Why EV charging stations run into a wall before opening",
+      "summary_excerpt": "Watts the catch: Why EV charging stations run into a wall before opening The Manila Times",
+      "publisher": "The Manila Times",
+      "source_label": "跨媒体 · 储能与充电",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-23T16:03:00+00:00",
+      "first_seen_at": "2026-12-03T10:14:00.286813+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNejhuc0xJMzhHTU0xMmRibzVTSVpzMy1WUWJadXRFNlk0Y2x4cDM1ZTNsaWl2dHlkcUdUZ0VfVGtFLWpla1JlanVhRUZkUlo3aVh1U0ZiQUpQNkhaMl93V0NIQmo1eTlTYjEwRXh6REgyUTg4QWpyUWtlQU0wVHF3OUxna1otQi12TjVYVlhFNmk2eTh6Z2JMb25WWG95T09zTUFITndod2IyaWdtS1hLTFlnQVFqSkRxbko5YjhFTEdJX0ZycGxhTdIBzgFBVV95cUxQM1huUXhNd1pyMWJrR1VWa3BMWWJjTlFBZkEwQVI5QUozdXZoNlRHdU1VRDZhdEd3TUE5bTN3QnVRam1mZWRUZkFaN0ZfSjJsNkdEUFZoaFdLNTdmRHNfSlpsNWktektfVUdVU2tmSDVOR3FBVmExWVVQbFI0TFZmNGNaLUVBLTlJdTdXWHpwQkdQQlItc240T2YwMU9xX2o2Z3JkMkFleVAyamYwb29pZ24yTnNJLWRpc0FtVkhQT004SDRnUDZUQjdQU1ppZw?oc=5",
+      "categories": [
+        "ev_charging"
       ],
       "priority": 1,
       "location_hints": [],
@@ -465,6 +798,31 @@
       "verified": false
     },
     {
+      "id": "3a45d7cc88ef7d3473a85197",
+      "title": "6.5GW BESS forecast for PH until 2028 as gov’t shifts to renewable energy By Joann Santiago-Villanueva MANILA – An energy research firm forecasts that around 6.5 gigawatts (GW) of battery energy storage system (BESS) will be installed in the Philippines until 2028 as the country shifts towards clean energy. The Department of Energy (DOE) has required new power projects with installed capacity of at least 10 megawatts (MW), such as solar and wind, to install BESS to save the collected power, which can be tapped when capacity is low. “In the short term (till 2028), our view is aligned with DOE’s latest committed plant list because it is not sensible for the model to build ‘more’ BESS in the system as it is not realistic for developers to deliver these projects (on top of what they already have) at a short lead time,” Patrick Tan, head of Wider Asia Pacific at Aurora Energy Research, said in a reply to questions from the Philippine News Agency Wednesday. For 2027, the increase in B",
+      "summary_excerpt": "6.5GW BESS forecast for PH until 2028 as gov’t shifts to renewable energy By Joann Santiago-Villanueva MANILA – An energy research firm forecasts that around 6.5 gigawatts (GW) of battery energy storage system (BESS) will be installed in the Philippines until 2028 as the country shifts towards clean energy. The Department of Energy (DOE) has required new power projects with installed capacity of at least 10 megawatts (MW), such as solar and wind, to install BESS to save the collected power, whic",
+      "publisher": "Facebook",
+      "source_label": "跨媒体 · 储能与充电",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-18T08:00:00+00:00",
+      "first_seen_at": "2026-12-03T10:14:00.286813+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaThud2Zxc2ZuN3FpTTdMMUxrYWJlWjExUXM4aEFDZlpySk1rWHFmNFlNS0ZLVGRZUUtYOGVXcGNobEw2Q2RLVVY4NUl3TmctMUlueml0VVFsUFJrSkR6TWxfamJyWVVZM1VuY1JVUFhDY1RhYlBhVU5zYktaU3lMSWZNMkE4RDhLVEt0bkNQa2ZBWVlMc1M5SGF1dlZvcGxZYXZjb1ZIUWNiVl95RENBTUY4QnRwOEk2Zl9pUVZYZ3lpTFo3X1ROc2JUN1U2VTdlREt5Nw?oc=5",
+      "categories": [
+        "solar_other",
+        "storage",
+        "power_other",
+        "ict_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "c716454e1e2f4fcb0640c9b7",
       "title": "Philippines among Southeast Asia’s largest Chinese solar buyers amid energy vulnerability",
       "summary_excerpt": "Philippines among Southeast Asia’s largest Chinese solar buyers amid energy vulnerability Manila Bulletin",
@@ -520,6 +878,28 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdk1FV2pkeURHelFoWVk3a2VKUzVRNTNjejNlVE94SmFpbXR4Y1hXRU1jejkzRDZxc1djU0NYR0d5d3NmaXZYeGRhcmRSbjNFWThuQ09JamZyQ09xRHN2UThsV2NnOEFRWkRUd0hyRnFhcjNlLVV6RW5oSDlmOHhnbFJuSWgxZkExVG1YbGQydkpNSHgyQmlzYjE3X0MxT2Nmdkh6UDNkSFVudVNTWS1BYXVKUnIxUQ?oc=5",
       "categories": [
         "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "cbebfacaff0befab8b0d48b6",
+      "title": "ACEN Corp. Reports 84% Surge in Q3 Profit to P3.3B, Driven by Renewable Energy Growth",
+      "summary_excerpt": "ACEN Corp. Reports 84% Surge in Q3 Profit to P3.3B, Driven by Renewable Energy Growth Daily Tribune",
+      "publisher": "Daily Tribune",
+      "source_label": "Daily Tribune · 索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "first_seen_at": "2026-12-03T10:13:58.290604+00:00",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xbVlPc2tmd3QxMEZLWXJYM3JxeV8xYTYxcll2NmdzWWptQ25xNGNwX2JJaHlFX1JwTGNxUW5rZlhfbDdGZDJuSDlxU3dUcHM4VFVhS2RJbXpNdVRkaE9NVVI3SFpJNVNFOEhQbUlQR25KVUE?oc=5",
+      "categories": [
+        "power_other"
       ],
       "priority": 1,
       "location_hints": [],
@@ -796,5 +1176,5 @@
       "verified": false
     }
   ],
-  "generated_at": "2026-12-02T05:43:44.259797+00:00"
+  "generated_at": "2026-12-03T10:13:48.172193+00:00"
 }
