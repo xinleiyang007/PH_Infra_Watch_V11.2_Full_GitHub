@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:56:32.899021+00:00",
+  "generated_at": "2026-12-04T23:15:13.436598+00:00",
   "configured_sources": 25,
   "successful_sources": 23,
   "sources": [
@@ -8,8 +8,8 @@
       "label": "Philstar · Business",
       "state": "ok",
       "fetched": 20,
-      "relevant": 2,
-      "latest_article_published_at": "2026-12-03T16:00:00+00:00"
+      "relevant": 1,
+      "latest_article_published_at": "2026-12-04T16:00:00+00:00"
     },
     {
       "id": "businessworld",
@@ -25,7 +25,7 @@
       "state": "ok",
       "fetched": 40,
       "relevant": 3,
-      "latest_article_published_at": "2026-12-04T02:20:00+00:00"
+      "latest_article_published_at": "2026-12-05T02:04:00+00:00"
     },
     {
       "id": "gma_news",
@@ -56,8 +56,8 @@
       "label": "Inquirer · Newsinfo",
       "state": "ok",
       "fetched": 40,
-      "relevant": 0,
-      "latest_article_published_at": null
+      "relevant": 2,
+      "latest_article_published_at": "2026-12-05T05:38:00+00:00"
     },
     {
       "id": "manilatimes_business",
@@ -71,7 +71,7 @@
       "id": "manilabulletin_index",
       "label": "Manila Bulletin · 索引",
       "state": "ok",
-      "fetched": 18,
+      "fetched": 17,
       "relevant": 4,
       "latest_article_published_at": "2026-11-21T01:51:54+00:00"
     },
@@ -80,14 +80,14 @@
       "label": "BusinessMirror · 索引",
       "state": "ok",
       "fetched": 100,
-      "relevant": 3,
+      "relevant": 2,
       "latest_article_published_at": "2026-12-03T12:15:25+00:00"
     },
     {
       "id": "abs_cbn_index",
       "label": "ABS-CBN News · 索引",
       "state": "ok",
-      "fetched": 0,
+      "fetched": 1,
       "relevant": 0,
       "latest_article_published_at": null
     },
@@ -95,7 +95,7 @@
       "id": "sunstar_index",
       "label": "SunStar · 索引",
       "state": "ok",
-      "fetched": 58,
+      "fetched": 55,
       "relevant": 1,
       "latest_article_published_at": "2026-11-15T08:00:00+00:00"
     },
@@ -103,7 +103,7 @@
       "id": "manilastandard_index",
       "label": "Manila Standard · 索引",
       "state": "ok",
-      "fetched": 9,
+      "fetched": 8,
       "relevant": 2,
       "latest_article_published_at": "2026-12-02T03:17:42+00:00"
     },
@@ -111,8 +111,8 @@
       "id": "dailytribune_index",
       "label": "Daily Tribune · 索引",
       "state": "ok",
-      "fetched": 77,
-      "relevant": 8,
+      "fetched": 100,
+      "relevant": 6,
       "latest_article_published_at": "2026-12-03T08:01:49+00:00"
     },
     {
@@ -127,15 +127,15 @@
       "id": "doe_index",
       "label": "DOE · 项目公告索引",
       "state": "ok",
-      "fetched": 36,
-      "relevant": 5,
+      "fetched": 38,
+      "relevant": 4,
       "latest_article_published_at": "2026-12-04T05:43:10+00:00"
     },
     {
       "id": "ppp_index",
       "label": "PPP Center · 项目索引",
       "state": "ok",
-      "fetched": 13,
+      "fetched": 14,
       "relevant": 0,
       "latest_article_published_at": null
     },
@@ -159,25 +159,25 @@
       "id": "topics_storage",
       "label": "跨媒体 · 储能与充电",
       "state": "ok",
-      "fetched": 33,
-      "relevant": 8,
+      "fetched": 26,
+      "relevant": 6,
       "latest_article_published_at": "2026-12-04T03:44:13+00:00"
     },
     {
       "id": "topics_ict",
       "label": "跨媒体 · ICT 工程",
       "state": "ok",
-      "fetched": 9,
-      "relevant": 4,
-      "latest_article_published_at": "2026-11-27T13:18:46+00:00"
+      "fetched": 8,
+      "relevant": 3,
+      "latest_article_published_at": "2026-11-23T08:27:41+00:00"
     },
     {
       "id": "philstar_headlines",
       "label": "Philstar · Headlines",
       "state": "ok",
       "fetched": 10,
-      "relevant": 0,
-      "latest_article_published_at": null
+      "relevant": 1,
+      "latest_article_published_at": "2026-12-04T16:00:00+00:00"
     },
     {
       "id": "manilatimes_green",
@@ -191,15 +191,15 @@
       "id": "powerphilippines_index",
       "label": "Power Philippines · 能源行业索引",
       "state": "ok",
-      "fetched": 38,
-      "relevant": 10,
-      "latest_article_published_at": "2026-12-03T22:45:47+00:00"
+      "fetched": 42,
+      "relevant": 11,
+      "latest_article_published_at": "2026-12-04T08:56:12+00:00"
     },
     {
       "id": "dcd_ph_index",
       "label": "Data Center Dynamics · 菲律宾数据中心索引",
       "state": "ok",
-      "fetched": 6,
+      "fetched": 8,
       "relevant": 1,
       "latest_article_published_at": "2026-11-20T08:00:00+00:00"
     }

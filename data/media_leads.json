@@ -2,6 +2,182 @@
   "schema_version": "11.2",
   "leads": [
     {
+      "id": "be17fd52fb76e03fc332717c",
+      "title": "Legarda, Leviste face plunder, graft charges",
+      "summary_excerpt": "The Office of the Ombudsman on Friday filed graft and plunder charges before the Sandiganbayan against Sen. Loren Legarda and her son, Batangas Rep. Leandro Leviste. Former Energy Secretary Alfonso Cusi was charged with the same alleged offenses in connection with over P35.8 billion worth of government solar energy service contracts awarded to 35 companies",
+      "publisher": "Inquirer",
+      "source_label": "Inquirer · Newsinfo",
+      "source_method": "rss",
+      "published_at": "2026-12-05T05:38:00+00:00",
+      "first_seen_at": "2026-12-04T23:15:19.356010+00:00",
+      "url": "https://newsinfo.inquirer.net/2352386/legarda-leviste-face-plunder-graft-charges",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "ee42fcbf10b3c77cdcb979b6",
+      "title": "Security Bank backs green energy with P400-B loans",
+      "summary_excerpt": "MANILA, Philippines — Philippine financial institutions are expanding funding for local renewable energy projects, with Security Bank Corp. financing more than 6,000 megawatts (MW) of clean power capacity valued at about P400 billion. Citing data from the Department of Energy (DOE), Security Bank said the Philippines requires roughly $153 billion in total power sector investments. READ:",
+      "publisher": "Inquirer",
+      "source_label": "Inquirer · Business",
+      "source_method": "rss",
+      "published_at": "2026-12-05T02:04:00+00:00",
+      "first_seen_at": "2026-12-04T23:15:15.080368+00:00",
+      "url": "https://business.inquirer.net/624161/security-bank-backs-green-energy-with-p400-b-loans",
+      "categories": [
+        "power_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "0f253c4c29ee0b6ee945374a",
+      "title": "Ilocos Sur farmers get solar-powered irrigation pumps to ease El Niño",
+      "summary_excerpt": "SAN ILDEFONSO, Ilocos Sur — The municipal government of Santa in this province on Friday, Dec. 4, turned over mobile solar-powered irrigation pumps to farmers’ associations to help reduce their dependence on costly fuel and prepare for the effects of El Niño. READ: DA: El Niño affects 12,595 farmers in Ilocos Region, causes P346M losses",
+      "publisher": "Inquirer",
+      "source_label": "Inquirer · Newsinfo",
+      "source_method": "rss",
+      "published_at": "2026-12-04T21:13:57+00:00",
+      "first_seen_at": "2026-12-04T23:15:19.356010+00:00",
+      "url": "https://newsinfo.inquirer.net/2352220/ilocos-sur-farmers-get-solar-powered-irrigation-pumps-to-ease-el-nino",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "6e9171a2e516bc4a83e289ff",
+      "title": "Security Bank arranges P400 billion renewable energy financing",
+      "summary_excerpt": "Security Bank Corp., through its investment banking arm, has mobilized nearly P400 billion in financing for renewable energy projects as the Philippines seeks to expand its power supply and reduce its reliance on fossil fuels.",
+      "publisher": "Philstar",
+      "source_label": "Philstar · Business",
+      "source_method": "rss",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "first_seen_at": "2026-12-04T23:15:13.634089+00:00",
+      "url": "https://www.philstar.com/business/2026/12/05/2574634/security-bank-arranges-p400-billion-renewable-energy-financing",
+      "categories": [
+        "power_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "5845bf34883aabf8863fd491",
+      "title": "Legarda, Leviste charged with plunder, graft",
+      "summary_excerpt": "The Office of the Ombudsman has formally filed before the Sandiganbayan plunder and graft charges against Sen. Loren Legarda, her son Batangas Rep. Leandro Leviste and former energy secretary Alfonso Cusi in connection with P35.8 billion worth of solar energy contracts.",
+      "publisher": "Philstar",
+      "source_label": "Philstar · Headlines",
+      "source_method": "rss",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "first_seen_at": "2026-12-04T23:15:25.125659+00:00",
+      "url": "https://www.philstar.com/headlines/2026/12/05/2574671/legarda-leviste-charged-plunder-graft",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "bd81fd6d89ccb6c048d5fcbb",
+      "title": "One Meralco Foundation brings solar power to two off-grid schools in Tawi-Tawi",
+      "summary_excerpt": "One Meralco Foundation brings solar power to two off-grid schools in Tawi-Tawi Power Philippines",
+      "publisher": "Power Philippines",
+      "source_label": "Power Philippines · 能源行业索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-04T08:56:12+00:00",
+      "first_seen_at": "2026-12-04T23:15:26.856418+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNEVhVFRfVVpydTdObGRZWm5JcGExME5Kdi02QVpBTTNCODBVWUtjSDcxQmkyaG04LXhGY21idU0wVHM2R0oteV9yQUJVYzJPQk9IZXl5RmN2eFl4M29IVTJ6NlVKS254SlRoYXJqR1dhUzB3Um9xZy1Sc3Y3MV9ORnJBY2N1SHY5VlpqMzlpSVo1dGZkNGZNMDdkT1hRWXczcVgzWUdTU2JhMGlp?oc=5",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "2678f4025f8aaa63156161c4",
+      "title": "DOE expands solar installer registry, sets mandatory registration by June 2027",
+      "summary_excerpt": "DOE expands solar installer registry, sets mandatory registration by June 2027 Power Philippines",
+      "publisher": "Power Philippines",
+      "source_label": "Power Philippines · 能源行业索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-04T08:44:13+00:00",
+      "first_seen_at": "2026-12-04T23:15:26.856418+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNkVlWmhxejRVYmdBVWNINm1mVW5CdURCUEh1QlcweUdxUE1Fci1rNmIzcXdZbDVZTkRUQ2Q3YzR2Si1kQWdXWTZPdTVSRlV4MVU2dFF3SlpNa09JRUtaN1FBcXpYa2hTU2lmdGZIb29MOWMyaXhGVVhKWjNyYy1XOFk0SUI4czFIdEhuNmQycml1V1M3UjR4MC1Kd0F6d1JHVG5CbW1Bb01RVVE?oc=5",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "4f6f425a4de6eb2c8106aad6",
+      "title": "Repower subsidiary secures PHP 1.9B loan for 12 MW Benguet hydropower projects",
+      "summary_excerpt": "Repower subsidiary secures PHP 1.9B loan for 12 MW Benguet hydropower projects Power Philippines",
+      "publisher": "Power Philippines",
+      "source_label": "Power Philippines · 能源行业索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-04T08:42:31+00:00",
+      "first_seen_at": "2026-12-04T23:15:26.856418+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQclQ4aDhRdmNhOEN0eXFxQVU4YVNfRnpjcVphOGJzUDNwTXlkWE1FaFRuME5JT09mZk9PcmJObmhiZkJjNC1ka0hyMkRxN2JLSkdtYTZTNFVTUWZNMmY5Vi1IU0ptajZkTE1KZFJtQWo5XzFRZnprMVJuRlgzTXFHUnFybGpfRVhDeUFTNWFhNVFOeklrSWNzb1BMb3REb3ZtZU1naEc3Vk1SajM0?oc=5",
+      "categories": [
+        "power_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "9b7a0e0f5a88b35a5f5b685b",
       "title": "DOE Consumer Safeguards as Gov Expands Access to Rooftop Solar",
       "summary_excerpt": "DOE Consumer Safeguards as Gov Expands Access to Rooftop Solar Department of Energy Philippines",
@@ -1419,5 +1595,5 @@
       "verified": false
     }
   ],
-  "generated_at": "2026-12-04T08:56:32.899021+00:00"
+  "generated_at": "2026-12-04T23:15:13.436598+00:00"
 }
