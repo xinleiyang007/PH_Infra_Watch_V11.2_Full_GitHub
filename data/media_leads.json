@@ -2,6 +2,161 @@
   "schema_version": "11.2",
   "leads": [
     {
+      "id": "9b7a0e0f5a88b35a5f5b685b",
+      "title": "DOE Consumer Safeguards as Gov Expands Access to Rooftop Solar",
+      "summary_excerpt": "DOE Consumer Safeguards as Gov Expands Access to Rooftop Solar Department of Energy Philippines",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE · 项目公告索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-04T05:43:10+00:00",
+      "first_seen_at": "2026-12-04T08:56:44.371492+00:00",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNTNWNTVxODRSa0FRYVFYSmpQaDhTUTVDNTVOM01jaVR1dk4zX2swYjNQWWVaNmRwRS02VzB6c1ZlNkpRalRfazlJc0FJR2dHVFQ3dS1KRWxZRXAxWVJDRHZUX0czcHJacDRfRENzT1UyaXlxMV9EbUo3QXo2SE1IWGVvOGU2RkExNzNuNHQ2SENJajJMYVZ0SWo4VXZCa3NZ?oc=5",
+      "categories": [
+        "solar_rooftop"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "ea1a28dd31ba219f045128e9",
+      "title": "Philippines regulator sets ‘comprehensive rules’ for energy storage as nation targets 65GWh of deployments by 2030",
+      "summary_excerpt": "Philippines regulator sets ‘comprehensive rules’ for energy storage as nation targets 65GWh of deployments by 2030 Energy-Storage.News",
+      "publisher": "Energy-Storage.News",
+      "source_label": "跨媒体 · 储能与充电",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-04T03:44:13+00:00",
+      "first_seen_at": "2026-12-04T08:56:45.652670+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNjFDMGl4N2dvaVNNTUpjcVVnX2NxU0czaVd0VGtfa3NGR0ttQXBqc0I4RHQtNUE4UGFlQ1Vhay1fR1hsRzQ0Tmt2Q1BLMDRzbVRWZHNSek5hV2hyeDZCYmZrejJKM1VjZlVSbnA2ZHVFX2VJdi1ncXdSbGt6TTBYM1FZazZla0wzTU5TRVFIc3d0di1aOFlIM3VHMmYyVGRwM2NmeUxFbk9rTXp0TUJrYldMVVNUTHNEa0QtUG9nWXhVVzVBZEdydnNVSF90MTFROUdXQkdQLXBwYzU5ZGc?oc=5",
+      "categories": [
+        "storage",
+        "ict_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "ba6e330bad44f36426433ae7",
+      "title": "REDC unit bags P1.9-B loan for hydropower plants",
+      "summary_excerpt": "MANILA, Philippines — A subsidiary of Repower Energy Development Corp. (REDC) has secured a P1.9-billion loan from Philippine Veterans Bank to finance three run-of-river hydropower projects in Benguet. On Thursday, the Tiu family-led REDC said wholly owned Baguio Asin Hydropower Corp. had signed an omnibus loan and security agreement with the bank. READ: REDC acquires P6.3-B",
+      "publisher": "Inquirer",
+      "source_label": "Inquirer · Business",
+      "source_method": "rss",
+      "published_at": "2026-12-04T02:20:00+00:00",
+      "first_seen_at": "2026-12-04T08:56:35.234936+00:00",
+      "url": "https://business.inquirer.net/623978/redc-unit-bags-p1-9-b-loan-for-hydropower-plants",
+      "categories": [
+        "power_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "966bca4592ef028541cb94d6",
+      "title": "PetroEnergy unit gets ERC nod for Capiz battery grid link",
+      "summary_excerpt": "MANILA, Philippines — EcoSolar Energy Corp. of the Yuchengco group has secured regulatory approval from the Energy Regulatory Commission (ERC) to build and own dedicated point-to-point transmission facilities for its battery energy storage project in Capiz. In a disclosure Thursday, parent firm PetroEnergy Resources Corp. said the ERC approved the transmission assets connecting the Panitan Energy",
+      "publisher": "Inquirer",
+      "source_label": "Inquirer · Business",
+      "source_method": "rss",
+      "published_at": "2026-12-04T02:14:00+00:00",
+      "first_seen_at": "2026-12-04T08:56:35.234936+00:00",
+      "url": "https://business.inquirer.net/623946/petroenergy-unit-gets-erc-nod-for-capiz-battery-grid-link",
+      "categories": [
+        "storage"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "2af888434aa75c030cf33190",
+      "title": "government building solar installations Archives",
+      "summary_excerpt": "government building solar installations Archives Power Philippines",
+      "publisher": "Power Philippines",
+      "source_label": "Power Philippines · 能源行业索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-03T22:45:47+00:00",
+      "first_seen_at": "2026-12-04T08:56:47.688068+00:00",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxaXZhR2NOOGRyTjJ5MHo2MnRVSDNQZkxuX2I4YjZBN3d0cjAzcHp6U2NRQXJfcUk2Z3VDQTRTZ0dMTTVKQlJwTHJGZGlrZ3NwcHRjX25ndElYMFU2andzOG8zT1didnhLUWpQR2RlVzdkbzNzUXFwd29VZEVTZw?oc=5",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "740207328e93a54ed052fa64",
+      "title": "Dito’s 5G slowest vs peers in AsPac",
+      "summary_excerpt": "Dennis Uy’s telco . may be the sole Philippine provider operating a 5G-only network, but its performance is outshined when pitted against similar operators abroad.",
+      "publisher": "Philstar",
+      "source_label": "Philstar · Business",
+      "source_method": "rss",
+      "published_at": "2026-12-03T16:00:00+00:00",
+      "first_seen_at": "2026-12-04T08:56:33.186652+00:00",
+      "url": "https://www.philstar.com/business/2026/12/04/2574400/ditos-5g-slowest-vs-peers-aspac",
+      "categories": [
+        "ict_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "1764fd0915d175aab4e9a5f6",
+      "title": "Globe unit bets on AI startups for growth",
+      "summary_excerpt": "Globe Telecom Inc.’s venture builder is eyeing to unlock more artificial intelligence (AI) startups in the Philippines to speed up the generation of P1.8 trillion in value to boost the economy.",
+      "publisher": "Philstar",
+      "source_label": "Philstar · Business",
+      "source_method": "rss",
+      "published_at": "2026-12-03T16:00:00+00:00",
+      "first_seen_at": "2026-12-04T08:56:33.186652+00:00",
+      "url": "https://www.philstar.com/business/2026/12/04/2574404/globe-unit-bets-ai-startups-growth",
+      "categories": [
+        "ict_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "8540547a40963949ae4420fe",
       "title": "Pagbilao flooding due to heavy rains, drainage woes – developer",
       "summary_excerpt": "LUCENA CITY — The developer of a proposed solar farm project in Pagbilao, Quezon, has attributed the heavy flooding that hit parts of the town on Tuesday to prolonged rains that overwhelmed the community’s drainage system. In a statement sent to the Inquirer on Thursday afternoon, Citicore Renewable Energy Corp. (CREC) said the heavy rains",
@@ -36,6 +191,28 @@
       "url": "https://newsinfo.inquirer.net/2351272/ombudsman-to-file-plunder-case-vs-legarda-leviste-over-failed-solar-projects",
       "categories": [
         "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "b40c93871b3f5ecf5642cd30",
+      "title": "SMGP plans to build BESS in Rizal",
+      "summary_excerpt": "SMGP plans to build BESS in Rizal BusinessMirror",
+      "publisher": "BusinessMirror",
+      "source_label": "BusinessMirror · 索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-03T12:15:25+00:00",
+      "first_seen_at": "2026-12-04T08:56:42.689849+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeGx6XzVuVUlmVFdzbUpxRloyMk03UVZ5T2MxMy11VDBGek5RMXJfT3RLMTF2UURYQzZFcEF4d3U5MS10R2ZZdXVWRUJxTTJISDU5VnV5bHhJLTRLVkplZzhNT25BdWVtNEZJLXhVQUN6QUtlMXpybWxYSWZwRmNMRA?oc=5",
+      "categories": [
+        "storage"
       ],
       "priority": 1,
       "location_hints": [],
@@ -732,6 +909,28 @@
       "verified": false
     },
     {
+      "id": "fa7a3ddf9e5b37f199733de1",
+      "title": "Philippines Targets 25 GW Renewable Energy Expansion by 2035 to Boost Clean Power Mix",
+      "summary_excerpt": "Philippines Targets 25 GW Renewable Energy Expansion by 2035 to Boost Clean Power Mix Daily Tribune",
+      "publisher": "Daily Tribune",
+      "source_label": "Daily Tribune · 索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-20T08:00:00+00:00",
+      "first_seen_at": "2026-12-04T08:56:43.835259+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPck5BWDNpLWl4dThvM202d09DaEdxaFgxSUM0VEtsdmxIeTZiYU1FUU5zMks3VmhZUGFWbi1ZbkJHMnRyakEzOTlET1h2NVN1X2pULXJiWkx5YWlsMXVsQTdOekZQWHBQMjlMenRhZ3ZNNHIyTWhhNUh6ZEQxQURjX1lXT1NyNFl6NGV1Y1RXaVY?oc=5",
+      "categories": [
+        "power_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "b9ccad0bb7dbea22399dc7e7",
       "title": "DOE wants Batangas as top site for data centers",
       "summary_excerpt": "DOE wants Batangas as top site for data centers Manila Standard",
@@ -832,6 +1031,50 @@
       "published_at": "2026-11-17T08:00:00+00:00",
       "first_seen_at": "2026-12-02T05:40:57.820589+00:00",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQk1lNmpzSk9jbndVbjByS3psNzBIYWhQZHhLWG5Dc19vcFZ5TmMyWTNTMHpzcDlWVG1kcVdtTVVMTFIzT0hkMmxUQ2JRNHgzVXdCaWNPOE9iWlBCblBhcmJNZnBPYmdKYUktdGNxRXZocEhqNVFod3RNeFphNlJ5aGtjZWNnQzNqLTd3RUtmZTVTVXpfbk43alRQVVM0YU1CVG0yRjlZZjdtUmowU0lHdXRKVnltMEpF?oc=5",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "59555a5f29bf56b4ccd94907",
+      "title": "Solar-Powered Irrigation Empowers Batangas Farmers Against El Niño Challenges",
+      "summary_excerpt": "Solar-Powered Irrigation Empowers Batangas Farmers Against El Niño Challenges Daily Tribune",
+      "publisher": "Daily Tribune",
+      "source_label": "Daily Tribune · 索引",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-17T08:00:00+00:00",
+      "first_seen_at": "2026-12-04T08:56:43.835259+00:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb244SlMzTHFpcGp5cXpLYm5WMjdqM2czdnpfa0Q3OEhwUG1kZWxLejItVXBqN2dRN21vX3B2RUJQUHFKT2h5T2p0b1p1QnA5ZmtZNVB0Q0ZqeFFvWGxqRmJfUXZjM2dfWEcxTmlDTTlud3Q0eGE1eTQ4SHl6S0VtODVCaUNuRGt4bEhwNTBkeTRZbENyZ3RsNXdaUVJOZw?oc=5",
+      "categories": [
+        "solar_other"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "e517c3b4859f5800bea852b3",
+      "title": "Philippines approves solar cell factory from undisclosed investor",
+      "summary_excerpt": "Philippines approves solar cell factory from undisclosed investor pv magazine Global",
+      "publisher": "pv magazine Global",
+      "source_label": "跨媒体 · 储能与充电",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-16T08:00:00+00:00",
+      "first_seen_at": "2026-12-04T08:56:45.652670+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGZOQUl6M0t5dTVwTGZOTl9JSzg1Z2JYcGZlUlZ1djZQMWQ1ckYtZlFJWkU1YTVKb2ZQRi1Yd2RSRktJWVVDRFJ2VUM3ZTUwYVQ4S051WkNGbTFSd2N6ZXRiYUJPNzRNYnJTN3g2YXVYSWt6VWI5SEJKN1Rfd2JiajdpNUxvZDdTRVltNGdGcXNzOGtrY1hqdUZRT3BuYjdIM21QSnNRSXY?oc=5",
       "categories": [
         "solar_other"
       ],
@@ -1176,5 +1419,5 @@
       "verified": false
     }
   ],
-  "generated_at": "2026-12-03T10:13:48.172193+00:00"
+  "generated_at": "2026-12-04T08:56:32.899021+00:00"
 }
