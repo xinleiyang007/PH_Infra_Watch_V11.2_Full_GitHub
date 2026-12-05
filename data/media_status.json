@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:15:13.436598+00:00",
+  "generated_at": "2026-12-05T07:41:26.688551+00:00",
   "configured_sources": 25,
   "successful_sources": 23,
   "sources": [
@@ -56,7 +56,7 @@
       "label": "Inquirer · Newsinfo",
       "state": "ok",
       "fetched": 40,
-      "relevant": 2,
+      "relevant": 1,
       "latest_article_published_at": "2026-12-05T05:38:00+00:00"
     },
     {
@@ -95,7 +95,7 @@
       "id": "sunstar_index",
       "label": "SunStar · 索引",
       "state": "ok",
-      "fetched": 55,
+      "fetched": 54,
       "relevant": 1,
       "latest_article_published_at": "2026-11-15T08:00:00+00:00"
     },
@@ -112,8 +112,8 @@
       "label": "Daily Tribune · 索引",
       "state": "ok",
       "fetched": 100,
-      "relevant": 6,
-      "latest_article_published_at": "2026-12-03T08:01:49+00:00"
+      "relevant": 5,
+      "latest_article_published_at": "2026-11-27T14:26:43+00:00"
     },
     {
       "id": "pna_index",
@@ -127,15 +127,15 @@
       "id": "doe_index",
       "label": "DOE · 项目公告索引",
       "state": "ok",
-      "fetched": 38,
-      "relevant": 4,
+      "fetched": 40,
+      "relevant": 5,
       "latest_article_published_at": "2026-12-04T05:43:10+00:00"
     },
     {
       "id": "ppp_index",
       "label": "PPP Center · 项目索引",
       "state": "ok",
-      "fetched": 14,
+      "fetched": 13,
       "relevant": 0,
       "latest_article_published_at": null
     },
@@ -159,7 +159,7 @@
       "id": "topics_storage",
       "label": "跨媒体 · 储能与充电",
       "state": "ok",
-      "fetched": 26,
+      "fetched": 24,
       "relevant": 6,
       "latest_article_published_at": "2026-12-04T03:44:13+00:00"
     },
@@ -167,9 +167,9 @@
       "id": "topics_ict",
       "label": "跨媒体 · ICT 工程",
       "state": "ok",
-      "fetched": 8,
-      "relevant": 3,
-      "latest_article_published_at": "2026-11-23T08:27:41+00:00"
+      "fetched": 12,
+      "relevant": 5,
+      "latest_article_published_at": "2026-11-27T13:18:46+00:00"
     },
     {
       "id": "philstar_headlines",
@@ -191,15 +191,15 @@
       "id": "powerphilippines_index",
       "label": "Power Philippines · 能源行业索引",
       "state": "ok",
-      "fetched": 42,
-      "relevant": 11,
+      "fetched": 39,
+      "relevant": 10,
       "latest_article_published_at": "2026-12-04T08:56:12+00:00"
     },
     {
       "id": "dcd_ph_index",
       "label": "Data Center Dynamics · 菲律宾数据中心索引",
       "state": "ok",
-      "fetched": 8,
+      "fetched": 10,
       "relevant": 1,
       "latest_article_published_at": "2026-11-20T08:00:00+00:00"
     }

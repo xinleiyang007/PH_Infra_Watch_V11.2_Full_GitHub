@@ -511,6 +511,28 @@
       "verified": false
     },
     {
+      "id": "0bb75c4e4b137b92726a715b",
+      "title": "NGCP’s massive energy storage system plan backed by regulator",
+      "summary_excerpt": "NGCP’s massive energy storage system plan backed by regulator Inquirer.net",
+      "publisher": "Inquirer.net",
+      "source_label": "跨媒体 · 储能与充电",
+      "source_method": "google_news_search",
+      "published_at": "2026-12-02T18:30:00+00:00",
+      "first_seen_at": "2026-12-05T07:41:36.599456+00:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSkRzSWtONFhLWmFGcmQyUmdYMDBubXFJLThpbUhESVhFZUlScF9NTi0xczlYeENCR1BmTTVBcmJKdnNHeWFGMWVtc1VTOWpkMjJsRnZIOVE1clBRN3R5Tm93MHExVVZwRWF0NlEzeU1sdU83MERuRzB3X2FORzdOZUtSVGJWTVE1UTluNHBzc2t1bXFPUy1kX3NKRzJFUdIBowFBVV95cUxPZmlGbzZveWV5cF90blZkTFd5WEZXT3JUbTNhLXJvMDVWQUxXRkFHMjQ1Skt6eWJHVU1NN3ZwTEl3d0dfQUdXbjFwS3B1VTFTdGZUb1JUZ2VaZkhzOGxRY0NfV0dlNTFBV3JvZ1pkSTg5ZDl0UkhlQWtkbTFoaVp2RmFsemhaQ09WMzVJaEhGbFdLQ1p1SHZlaE5xMUZJdWJRTHJR?oc=5",
+      "categories": [
+        "storage"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "c53909f06176b9b7896d2d4e",
       "title": "Aboitiz Foundation taps Schneider Electric for remote solar monitoring in last-mile schools",
       "summary_excerpt": "Aboitiz Foundation taps Schneider Electric for remote solar monitoring in last-mile schools Power Philippines",
@@ -1107,6 +1129,28 @@
       "verified": false
     },
     {
+      "id": "29e73ac5f597a1f34995fdab",
+      "title": "US funds study for 2,166-kilometer Philippine subsea cable to secure data center backbone",
+      "summary_excerpt": "US funds study for 2,166-kilometer Philippine subsea cable to secure data center backbone Manila Bulletin",
+      "publisher": "Manila Bulletin",
+      "source_label": "跨媒体 · ICT 工程",
+      "source_method": "google_news_search",
+      "published_at": "2026-11-20T08:00:00+00:00",
+      "first_seen_at": "2026-12-05T07:41:36.882488+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWUxLMTF2dElPV0Zlbnd4ejI2dm5ZQXFiSUUxcExwZjVsV3QzZ3gzMS1sbklXX0ZkeFNvQzlkUndiX2Y4UlZSOUZEMURTb3U5dnowX0toZF9KRUFiMEFXMWJWM01iR2hrNzZJVUQ1MjRvUFZoa3d5QllDQk5xU3k3b0RReUtfQVBfbE9ONmlsOWJGdHlUeXljekx2ZW85WXJGazJTSzBibENocFFqWmRyZ1M1aXg3ZHli?oc=5",
+      "categories": [
+        "datacenter"
+      ],
+      "priority": 1,
+      "location_hints": [],
+      "extracted_facts": {
+        "fields": {},
+        "organization_mentions_unassigned": []
+      },
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "b9ccad0bb7dbea22399dc7e7",
       "title": "DOE wants Batangas as top site for data centers",
       "summary_excerpt": "DOE wants Batangas as top site for data centers Manila Standard",
@@ -1595,5 +1639,5 @@
       "verified": false
     }
   ],
-  "generated_at": "2026-12-04T23:15:13.436598+00:00"
+  "generated_at": "2026-12-05T07:41:26.688551+00:00"
 }
